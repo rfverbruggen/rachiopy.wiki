@@ -1,6 +1,6 @@
 # Releasing
 
-This page describes the steps for publishing a new Home Assistant release. Those steps requires that you don't use forks but work with the repositories themself. The hass-release script is a helper to do a release.
+This page describes the steps for publishing a new rachiopy release. Those steps requires that you don't use forks but work with the repositories themself.
 
 ## Release preparation
 
