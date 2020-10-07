@@ -28,13 +28,3 @@ NOW = datetime.now().strftime("%m%d%Y%H%M%S")
 
 VERSION = f"1.x.y-dev{NOW}"
 ```
-
-# Bugfix Release
-
-* Checkout master and update it.
-* Create a new release branch from master.
-* Cherry-pick the PRs which were milestoned.
-* Update setup.py with the correct version number and push that commit to release branch.
-* Create a pull request from the release branch to master with the upcoming release number as the title.
-* Merge pull request (DO NOT SQUASH!). Use Merge pull request.
-* Go to releases, click Draft a new release and tag a new release on the master branch. "Tag version" and "Release title" are the version number (O.x for major version, 0.x.y for minor and bug fix releases). Press "Publish release" to finish the process.
