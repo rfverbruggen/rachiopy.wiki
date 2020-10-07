@@ -20,13 +20,14 @@ This page describes the steps for publishing a new rachiopy release. Those steps
 * Go to releases, click Draft a new release and tag a new release on the master branch. "Tag version" and "Release title" are the version number (O.x for major version, 0.x.y for minor and bug fix releases). Press "Publish release" to finish the process.
 * Merge master into dev.
 * Update setup.py with the upcoming version number (including the dev tag) and push that commit to the dev branch.
-'
+
+```
 from datetime import datetime
 
 NOW = datetime.now().strftime("%m%d%Y%H%M%S")
 
 VERSION = f"1.x.y-dev{NOW}"
-'
+```
 
 # Bugfix Release
 
